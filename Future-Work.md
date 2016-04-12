@@ -4,7 +4,7 @@ There are a number of areas for good future work and extensions to the current a
 One of the most meaningful (and more difficult) extensions would be the ability to make a query to the console, describing a desired topology, and get in response the list of nodes that provides such a topology. Finding the list of nodes to provide a given topology seems to be a hard problem.
 
 ## Ability to Control Mapper from Experiment
-Right now the work flow is to start an experiment (sets up wireless interfaces), then start the mapper to determine connectivity and visualize, then the experiment queries the controller for visibility from particular nodes, and once a topology is found (probably by manipulating noise antennas) the experimenter can kill the mapper, at which time the experiment continues running with the discovered topology. 
+Right now the work flow is to start an experiment (sets up wireless interfaces), then start the mapper to determine connectivity and visualize, then the experiment queries the controller for visibility from particular nodes, and once a topology is found (probably by manipulating noise antennas) the experimenter can kill the mapper, at which time the experiment continues running with the discovered topology. It'd be nice to instead support receiving a signal on the client to stop the application (send directly from the experiment, maybe).
 
 ## Share or Automate Configuration
 There must be a defined set of nodes for both the OMF experiment definition and the mapper, and right now they're managed separately. It'd be more desirable to design them to share a defined topology.
