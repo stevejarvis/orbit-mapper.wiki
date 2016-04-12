@@ -15,6 +15,6 @@ Here's how to use the tool and see how it works.
 Color the links in Gephi based on the RTT (for example). 
  * Click Edges -> Attributes -> RTT -> Choose a colorful palette -> Apply
 
-![gephi](http://imgur.com/i3W7a9e)
+![gephi](https://raw.githubusercontent.com/stevejarvis/orbit-mapper/master/doc/gephi-demo.png)
 
  * Show the node labels by clicking the **T** at the bottom.
