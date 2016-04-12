@@ -3,6 +3,9 @@ There are a number of areas for good future work and extensions to the current a
 ## Topology Finding
 One of the most meaningful (and more difficult) extensions would be the ability to make a query to the console, describing a desired topology, and get in response the list of nodes that provides such a topology. Finding the list of nodes to provide a given topology seems to be a hard problem.
 
+## Integrate with OMF
+Ideally, this functionality would be available in OMF natively, and mapping determined alongside noise antenna manipulation and the like. Also hard, but in the software engineering sense more than algorithmic. 
+
 ## Ability to Control Mapper from Experiment
 Right now the work flow is to start an experiment (sets up wireless interfaces), then start the mapper to determine connectivity and visualize, then the experiment queries the controller for visibility from particular nodes, and once a topology is found (probably by manipulating noise antennas) the experimenter can kill the mapper, at which time the experiment continues running with the discovered topology. It'd be nice to instead support receiving a signal on the client to stop the application (send directly from the experiment, maybe).
 
