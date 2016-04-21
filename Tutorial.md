@@ -31,7 +31,7 @@ It's assumed that the experimenter has been granted access to the Orbit Lab and 
 
     ```    
     git clone https://github.com/stevejarvis/orbit-mapper.git
-    scp -r orbit-mapper <username>@console.grid.orbit-lab.org
+    scp -r orbit-mapper <username>@console.grid.orbit-lab.org:~
     ```
 
 3. Install required gems on console.
@@ -39,7 +39,7 @@ It's assumed that the experimenter has been granted access to the Orbit Lab and 
     ```
     ssh <username>@console.grid.orbit-lab.org
     cd orbit-mapper/deps/
-    gem install --user-install net-ssh-2.6.5.gem
+    gem install --user-install net-ssh-2.9.2.gem
     gem install --user-install net-scp-1.2.1.gem
     gem install --user-install builder-3.2.2.gem
     gem install --user-install sinatra-1.4.7.gem
