@@ -62,7 +62,7 @@ It's assumed that the experimenter has been granted access to the Orbit Lab and 
 
 5. Start Orbit Mapper.
 
-    In another shell, get a console on Orbit to run the mapping tool. Again, if using a topology other than the default make changes in nodes.json to reflect this (and the changes should correspond to those made in setup-exp.rb).
+    In another shell, get a console on Orbit to run the mapping tool. Again, if using a topology other than the default make changes in nodes.json to reflect this (and the changes should correspond to those made in setup-exp.rb). If in a group experiment the "-p" argument can be used to bind to non-conflicting ports.
 
     ```
     ssh <username>@console.grid.orbit-lab.org
