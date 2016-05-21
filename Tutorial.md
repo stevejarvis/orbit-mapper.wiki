@@ -49,7 +49,9 @@ It's assumed that the experimenter has been granted access to the Orbit Lab and 
 
     The experiment is not directly part of the mapping process, but necessary because it brings up the wireless (wlan0) devices and assigns them addresses. This is particular to the Orbit Lab; if the Mapper were run in an environment that had the desired interfaces already configured it would not be necessary. 
 
-    The example experiment does only the minimal setup, and existing experiments hopefully need to incorporate few or zero changes. If not using the default topology or participating in a group experiment on ORBIT, it is necessary to first edit setup-exp.rb to reflect the correct topology.
+    The example experiment does only the minimal setup, and existing experiments hopefully need to incorporate few or zero changes. 
+
+    _Note: If not using the default topology it is necessary to first edit setup-exp.rb to reflect the desired one, and if participating in a group experiment on ORBIT also specify unique IP addresses (easiest to just change the 3rd octet)._
 
     ```
     cd ../example
@@ -62,7 +64,9 @@ It's assumed that the experimenter has been granted access to the Orbit Lab and 
 
 5. Start Orbit Mapper.
 
-    In another shell, get a console on Orbit to run the mapping tool. Again, if using a topology other than the default make changes in nodes.json to reflect this (and the changes should correspond to those made in setup-exp.rb). If in a group experiment the "-p" argument can be used to bind to non-conflicting ports.
+    In another shell, get a console on Orbit to run the mapping tool. 
+
+    _Note: Again, if using a topology other than the default make changes in nodes.json to reflect this (and the changes should correspond to those made in setup-exp.rb in the previous step). If in a group experiment the "-p" argument can be used to operate the service on a non-conflicting port._
 
     ```
     ssh <username>@console.grid.orbit-lab.org
