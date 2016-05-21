@@ -49,20 +49,20 @@ It's assumed that the experimenter has been granted access to the Orbit Lab and 
 
     The experiment is not directly part of the mapping process, but necessary because it brings up the wireless (wlan0) devices and assigns them addresses. This is particular to the Orbit Lab; if the Mapper were run in an environment that had the desired interfaces already configured it would not be necessary. 
 
-    The example experiment does only the minimal setup, and existing experiments hopefully need to incorporate few or zero changes.
+    The example experiment does only the minimal setup, and existing experiments hopefully need to incorporate few or zero changes. If not using the default topology or participating in a group experiment on ORBIT, it is necessary to first edit setup-exp.rb to reflect the correct topology.
 
     ```
     cd ../example
     omf exec setup-exp.rb
     ```
 
-    Now wait a bit (depends on the number of nodes, for this topology probably less than 1 minute). Move on to the next step once "All interfaces are set up" is printed to stdout. Leave this process running, as the wireless interfaces will be taken down once it exits.
+    Now wait a bit (depends on the number of nodes, for default topology probably less than 1 minute). Move on to the next step once "All interfaces are set up" is printed to stdout. Leave this process running, as the wireless interfaces will be taken down once it exits.
 
     _Note: Sometimes not all available nodes are successfully brought up, and in that case the experimenter should power cycle the nodes and try again (`omf tell -a offs -t [1..4,1..4]` and `omf tell -a on -t [1..4,1..4]`). By default, OMF will notify and fail to start the experiment if errors are encountered._
 
 5. Start Orbit Mapper.
 
-    In another shell, get a console on Orbit to run the mapping tool. 
+    In another shell, get a console on Orbit to run the mapping tool. Again, if using a topology other than the default make changes in nodes.json to reflect this (and the changes should correspond to those made in setup-exp.rb).
 
     ```
     ssh <username>@console.grid.orbit-lab.org
