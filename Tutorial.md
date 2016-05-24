@@ -18,7 +18,7 @@ It's assumed that the experimenter has been granted access to the Orbit Lab and 
 
     ```
     ssh <username>@console.grid.orbit-lab.org
-    omf tell -a offs -t all
+    omf tell -a offs -t [1..4,1..4]
     omf load -t [1..4,1..4] -i baseline.ndz
     omf tell -a on -t [1..4,1..4]
     ```
