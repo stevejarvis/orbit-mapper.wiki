@@ -25,6 +25,8 @@ It's assumed that the experimenter has been granted access to the Orbit Lab and 
 
     _Note:  It may be that not all 400 nodes are operational. At the time of writing 11 of the expected 16 in this topology were available. The others may return "ERROR (NOT REGISTERED)". That is OK, there is no effect other than seeing only a subset of the designated nodes in results. The stdout of the above commands should specify which nodes are available, or you can request it at anytime with `omf stat -t [1..4,1..4]`._
 
+    _Note 2: The nodes in your topology should be accessible over SSH now: `ssh root@node1-1`. Each of these nodes should have a wlan0 interface up (use `ifconfig`) with an assigned IP address. If not, try rebooting the node or reloading the baseline.ndz image._
+
 2. Clone project to local computer and copy sources to the console.
 
     There is no Internet access from the Orbit Lab console, so the project must be sent over SSH from the experimenter's computer.
@@ -75,7 +77,7 @@ It's assumed that the experimenter has been granted access to the Orbit Lab and 
     ```
 
     These options specify:
-    * -m 10.10.0.10: That the master IP -- or the controlling application -- has IP address 10.10.0.10. This is the address the control.rb application listens on, and in this case is the address of the Orbit console. You can retrieve the address of the host interface to the nodes with `ip addr`.
+    * -m 10.10.0.10: That the master IP -- or the controlling application -- has IP address 10.10.0.10. This is the address the control.rb application listens on, and in this case is the address of the dataplane interface of the Orbit console. You can retrieve the address of the host interface to the nodes with `ip addr`.
     * -n lib/nodes.json: nodes.json is the configuration file, containing the hostname, address, user, and SSH key to use for each node in the experiment. For a different environment or other network, this file should be used to specify the appropriate configuration.
     * -d 3: Sets a delay of 3 seconds between rounds of pings on each node and refreshes of the connectivity file result.
     * -o ~/connectivity: Specifies an output file of ~/connectivity.gexf, where the results will be placed. [GEXF format](https://gephi.org/gexf/format/schema.html) is the preferred format of a number of tools, including Gephi.
